@@ -1,2 +1,48 @@
-# ai-user-story-generator
-AI assistant that turns rough feature ideas into user stories, acceptance criteria, KPIs and compliance notes for US credit, UK and Swedish edtech products.
+# AI User Story Generator
+
+An AI assistant that turns rough product ideas into sprint-ready user stories, built with Google AI Studio (Gemini).
+
+## The problem
+Product Owners spend hours turning vague feature requests into user stories, acceptance criteria and compliance checks, especially in regulated domains like consumer credit and education.
+
+## What it does
+Given a feature idea and product context, it returns:
+- Problem statement and user stories
+- Acceptance criteria (Given/When/Then)
+- Edge cases, risks and assumptions
+- Measurable success metrics (KPIs)
+- Out-of-scope list
+- Market-specific compliance notes (US FCRA)
+  
+## How I improved it
+| Version | Change | Result |
+|---|---|---|
+| v1 | Basic story structure | Good format, but assumed a credit bureau app was a lender |
+| v2 | Added market-specific regulations | Compliance sections appeared |
+| v3 | Added product context, assumptions, KPIs, out-of-scope, safety rules | 
+
+## Key learning
+"AI fills gaps with confident assumptions. Domain expertise is what catches them. Explicit product context and safety rules made the output usable by engineering."
+
+## Sample outputs
+![v1 output](v1-credit-output.png)
+![v3 output](v3-credit-output.png)
+
+## System instructions (v3)
+You are an assistant to a senior Product Owner. When I give you a rough feature idea, respond with:
+1. Problem statement (one line)
+2. Three user stories ("As a… I want… so that…")
+3. Acceptance criteria for each, in Given/When/Then format
+4. Three edge cases or risks
+5. Two questions I should ask stakeholders
+If my idea is too vague, ask up to 2 clarifying questions first. Be concise.
+
+For anything involving credit or personal data, add a "Compliance & privacy considerations" section.
+
+6. State the assumptions you made about the product, so I can correct them.
+7. Add 2–3 measurable success metrics (KPIs) with target numbers.
+8. Add an "Out of scope" list.
+For security-related features, never block a user from protecting themselves (e.g., fraud alerts, credit lock).
+
+## Tools
+Google AI Studio · Gemini · Structured output (JSON)
