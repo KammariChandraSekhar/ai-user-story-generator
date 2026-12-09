@@ -29,6 +29,8 @@ Given a feature idea and product context, it returns:
 
 <img width="940" height="374" alt="image" src="https://github.com/user-attachments/assets/15f941fb-72e6-448e-a03e-84712f513269" />
 
+<img width="602" height="477" alt="Compliance, KPIs, Out of Scope" src="https://github.com/user-attachments/assets/ec6df43e-96f6-4939-b3ed-dbed5f8c922c" />
+
 
 ## System instructions (v3)
 You are an assistant to a senior Product Owner. When I give you a rough feature idea, respond with:
