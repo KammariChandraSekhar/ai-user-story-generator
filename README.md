@@ -25,11 +25,11 @@ Given a feature idea and product context, it returns:
 "AI fills gaps with confident assumptions. Domain expertise is what catches them. Explicit product context and safety rules made the output usable by engineering."
 
 ## Sample outputs
-<img width="940" height="421" alt="image" src="https://github.com/user-attachments/assets/bd935a37-31bd-4cd2-8077-7a511c892082" />
-
-<img width="940" height="374" alt="image" src="https://github.com/user-attachments/assets/15f941fb-72e6-448e-a03e-84712f513269" />
-
-<img width="602" height="477" alt="Compliance, KPIs, Out of Scope" src="https://github.com/user-attachments/assets/ec6df43e-96f6-4939-b3ed-dbed5f8c922c" />
+<img width="602" height="302" alt="Open Banking Thin File Consent   Data Miniization" src="https://github.com/user-attachments/assets/45065342-e326-4548-93ab-b835ae79b376" />
+<img width="602" height="239" alt="Lock vs Unlock Security Asymmetry" src="https://github.com/user-attachments/assets/d90985c1-c625-4865-a32a-953b8852af77" />
+<img width="602" height="285" alt="FCRA 30-Day vs 45-Day Clock   605B Risk" src="https://github.com/user-attachments/assets/90ad4602-53c9-48c1-a004-1552d8b52edf" />
+<img width="602" height="477" alt="Compliance, KPIs, Out of Scope" src="https://github.com/user-attachments/assets/fd79410c-c555-4d49-ad82-7561907387ec" />
+<img width="602" height="270" alt="Self Protection Invariant During International Travel" src="https://github.com/user-attachments/assets/01e510c1-5bd8-43f2-bceb-5b32c7df695d" />
 
 
 ## System instructions (v3)
