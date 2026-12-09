@@ -25,12 +25,11 @@ Given a feature idea and product context, it returns:
 "AI fills gaps with confident assumptions. Domain expertise is what catches them. Explicit product context and safety rules made the output usable by engineering."
 
 ## Sample outputs
-<img width="602" height="302" alt="Open Banking Thin File Consent   Data Miniization" src="https://github.com/user-attachments/assets/45065342-e326-4548-93ab-b835ae79b376" />
-<img width="602" height="239" alt="Lock vs Unlock Security Asymmetry" src="https://github.com/user-attachments/assets/d90985c1-c625-4865-a32a-953b8852af77" />
-<img width="602" height="285" alt="FCRA 30-Day vs 45-Day Clock   605B Risk" src="https://github.com/user-attachments/assets/90ad4602-53c9-48c1-a004-1552d8b52edf" />
-<img width="602" height="477" alt="Compliance, KPIs, Out of Scope" src="https://github.com/user-attachments/assets/fd79410c-c555-4d49-ad82-7561907387ec" />
-<img width="602" height="270" alt="Self Protection Invariant During International Travel" src="https://github.com/user-attachments/assets/01e510c1-5bd8-43f2-bceb-5b32c7df695d" />
-
+<img width="602" height="270" alt="Self Protection Invariant During International Travel" src="https://github.com/user-attachments/assets/3d4c5e39-0327-41d4-b91c-c37ef9d6480c" />
+<img width="602" height="239" alt="Lock vs Unlock Security Asymmetry" src="https://github.com/user-attachments/assets/26a8c469-3ff5-4805-9241-b5d215b5ca36" />
+<img width="602" height="302" alt="Open Banking Thin File Consent   Data Miniization" src="https://github.com/user-attachments/assets/c04222e5-ec4f-41a6-9999-11bba711a4a4" />
+<img width="602" height="285" alt="FCRA 30-Day vs 45-Day Clock   605B Risk" src="https://github.com/user-attachments/assets/dba198a6-7dac-47d2-8b15-7f024cd1d7fd" />
+<img width="602" height="477" alt="Compliance, KPIs, Out of Scope" src="https://github.com/user-attachments/assets/c334e996-f4e5-4304-9461-61b486346908" />
 
 ## System instructions (v3)
 You are an assistant to a senior Product Owner. When I give you a rough feature idea, respond with:
