@@ -25,10 +25,10 @@ Given a feature idea and product context, it returns:
 "AI fills gaps with confident assumptions. Domain expertise is what catches them. Explicit product context and safety rules made the output usable by engineering."
 
 ## Sample outputs
-!<img width="940" height="421" alt="image" src="https://github.com/user-attachments/assets/bd935a37-31bd-4cd2-8077-7a511c892082" />
-(v1-credit-output.png)
-!<img width="940" height="374" alt="image" src="https://github.com/user-attachments/assets/15f941fb-72e6-448e-a03e-84712f513269" />
-(v3-credit-output.png)
+<img width="940" height="421" alt="image" src="https://github.com/user-attachments/assets/bd935a37-31bd-4cd2-8077-7a511c892082" />
+
+<img width="940" height="374" alt="image" src="https://github.com/user-attachments/assets/15f941fb-72e6-448e-a03e-84712f513269" />
+
 
 ## System instructions (v3)
 You are an assistant to a senior Product Owner. When I give you a rough feature idea, respond with:
